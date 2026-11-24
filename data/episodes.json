@@ -1,5 +1,38 @@
 [
  {
+  "guid": "46049c2f-578d-485a-b26f-cbf7e8dae3af",
+  "numero": 337,
+  "titulo": "#337: GEA, Cainan. A Imputação de Conhecimento na Sociedade por Ações. Editora Quartier Latin do Brasil: São Paulo. 2026",
+  "convidados": [
+   {
+    "nome": "Cainan Gea",
+    "sobrenome": "Gea",
+    "citacao": "GEA, Cainan",
+    "variantes": [
+     "GEA, Cainan"
+    ]
+   }
+  ],
+  "autores": [],
+  "origem_convidado": "titulo",
+  "obra": "A Imputação de Conhecimento na Sociedade por Ações. Editora Quartier Latin do Brasil: São Paulo. 2026.",
+  "ano_obra": 2026,
+  "data": "2026-11-24",
+  "duracao_seg": 4882,
+  "descricao": "A nossa xícara de café com leite de Direito Empresarial de hoje vai tratar sobre o livro “AImputação de Conhecimento na Sociedade por Ações” de Cainan Gea. E para isso teremos a alegria de contar com a participação do próprio autor para comentá-lo.",
+  "spotify": "https://podcasters.spotify.com/pod/show/direito-empresarial-caf-com-leite/episodes/337-GEA--Cainan--A-Imputao-de-Conhecimento-na-Sociedade-por-Aes--Editora-Quartier-Latin-do-Brasil-So-Paulo--2026-e3stdai",
+  "mp3": "https://anchor.fm/s/654b6580/podcast/play/129987346/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F437466309-44100-2-4aa1cfbb6a1728.mp3",
+  "id": "337",
+  "youtube": "hbAt5HM7Zts",
+  "transcricao": "ok",
+  "temas": [
+   "Societário geral",
+   "Sociedades anônimas (S.A.)",
+   "Contratos empresariais",
+   "Governança corporativa"
+  ]
+ },
+ {
   "guid": "37c32e38-1fad-4498-b710-b3d589fbe636",
   "numero": 336,
   "titulo": "#336: TIRONI, Fábio. Insolvência no Agronegócio: Crédito, Extraconcursalidade e o Microssistema de Recuperação. 1a Edição. Editora Quartier Latin do Brasil: São Paulo, verão de 2026",
