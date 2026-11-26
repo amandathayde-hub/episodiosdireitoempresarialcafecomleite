@@ -1,5 +1,41 @@
 [
  {
+  "guid": "614ef9ff-cb95-46ac-a9bd-83240edf30c7",
+  "numero": 338,
+  "titulo": "#338: ARMANI, Wagner. ZARAMELLA. Jéssica. Sociedades de Assessores de Investimentos. In: Revista Brasileira de Direito Comercial, Empresarial, Concorrencial e do Consumidor. Editora: Lex Magister",
+  "convidados": [
+   {
+    "nome": "Wagner José Penereiro Armani",
+    "sobrenome": "Armani",
+    "citacao": "ARMANI, Wagner José Penereiro",
+    "variantes": [
+     "ARMANI, Wagner",
+     "ARMANI, Wagner José Penereiro",
+     "Wagner Armani"
+    ]
+   }
+  ],
+  "autores": [],
+  "origem_convidado": "titulo",
+  "obra": "ZARAMELLA. Jéssica. Sociedades de Assessores de Investimentos. In: Revista Brasileira de Direito Comercial, Empresarial, Concorrencial e do Consumidor. Editora: Lex Magister.",
+  "ano_obra": null,
+  "data": "2026-11-26",
+  "duracao_seg": 3685,
+  "descricao": "A nossa xícara de café com leite de Direito Empresarial de hoje vai tratar sobre o artigo “Sociedades de Assessores de Investimentos” escrito pelo professor Wagner Armani e Jéssica Zaramella. E para isso teremos a alegria de contar com a participação dos próprios autores para comentá-lo.",
+  "spotify": "https://podcasters.spotify.com/pod/show/direito-empresarial-caf-com-leite/episodes/338-ARMANI--Wagner--ZARAMELLA--Jssica--Sociedades-de-Assessores-de-Investimentos--In-Revista-Brasileira-de-Direito-Comercial--Empresarial--Concorrencial-e-do-Consumidor--Editora-Lex-Magister-e3t1l5f",
+  "mp3": "https://anchor.fm/s/654b6580/podcast/play/130126447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437651642-44100-2-eded508e862ed8.mp3",
+  "id": "338",
+  "youtube": "SIZsMdKAy84",
+  "transcricao": "ok",
+  "temas": [
+   "Teoria da empresa e da atividade negocial",
+   "Societário geral",
+   "Contratos empresariais",
+   "Concorrência e antitruste",
+   "Governança corporativa"
+  ]
+ },
+ {
   "guid": "46049c2f-578d-485a-b26f-cbf7e8dae3af",
   "numero": 337,
   "titulo": "#337: GEA, Cainan. A Imputação de Conhecimento na Sociedade por Ações. Editora Quartier Latin do Brasil: São Paulo. 2026",
