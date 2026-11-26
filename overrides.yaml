@@ -27,6 +27,8 @@ episodios:
     convidados: ["Guilherme Vinseiro Martins"]
   "314":            # no YouTube este episódio foi publicado como "#114"
     youtube: "4ekEghNHt1k"
+  "338":            # título escrito "ZARAMELLA. Jéssica." (coautora ficava de fora)
+    convidados: ["Wagner José Penereiro Armani", "Jéssica Zaramella"]
 
 # Grafias diferentes da mesma pessoa: "como aparece": "como deve aparecer"
 pessoas:
