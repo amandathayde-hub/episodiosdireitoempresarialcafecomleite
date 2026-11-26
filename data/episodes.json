@@ -13,10 +13,18 @@
      "ARMANI, Wagner José Penereiro",
      "Wagner Armani"
     ]
+   },
+   {
+    "nome": "Jéssica Zaramella",
+    "sobrenome": "Zaramella",
+    "citacao": "ZARAMELLA, Jéssica",
+    "variantes": [
+     "ZARAMELLA, Jéssica"
+    ]
    }
   ],
   "autores": [],
-  "origem_convidado": "titulo",
+  "origem_convidado": "correcao",
   "obra": "ZARAMELLA. Jéssica. Sociedades de Assessores de Investimentos. In: Revista Brasileira de Direito Comercial, Empresarial, Concorrencial e do Consumidor. Editora: Lex Magister.",
   "ano_obra": null,
   "data": "2026-11-26",
