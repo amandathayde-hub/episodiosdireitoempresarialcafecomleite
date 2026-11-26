@@ -158,7 +158,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -175,5 +175,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # O GitHub às vezes ainda não "enxerga" o pacote recém-enviado e a
+      # publicação falha; nesse caso espera um pouco e tenta de novo.
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5

@@ -54,6 +54,8 @@ def aplicar_overrides(episodios, overrides):
             ep["origem_convidado"] = "correcao"
         if "autores" in o:
             ep["autores"] = [pessoa_natural(n) for n in o["autores"]]
+        if "obra" in o:
+            ep["obra"] = o["obra"]
         if "temas" in o:
             ep["temas_manual"] = list(o["temas"])
         if "youtube" in o:

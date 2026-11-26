@@ -9,6 +9,7 @@
 #       numero:      número correto do episódio
 #       convidados:  quem participa do episódio, na forma "Nome Sobrenome"
 #       autores:     autores da obra comentada, quando não são os convidados
+#       obra:        título da obra, quando o site mostra o título errado
 #       temas:       lista de temas (substitui a classificação automática)
 #       youtube:     código do vídeo (o que vem depois de "watch?v=" no link)
 #       ocultar:     true  (esconde o episódio do site)
@@ -29,6 +30,7 @@ episodios:
     youtube: "4ekEghNHt1k"
   "338":            # título escrito "ZARAMELLA. Jéssica." (coautora ficava de fora)
     convidados: ["Wagner José Penereiro Armani", "Jéssica Zaramella"]
+    obra: "Sociedades de Assessores de Investimentos. In: Revista Brasileira de Direito Comercial, Empresarial, Concorrencial e do Consumidor. Editora: Lex Magister."
 
 # Grafias diferentes da mesma pessoa: "como aparece": "como deve aparecer"
 pessoas:
