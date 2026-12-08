@@ -1,5 +1,40 @@
 [
  {
+  "guid": "fc8bd931-bf4c-4278-805e-fa8c730f4a4c",
+  "numero": null,
+  "titulo": "Aula Ao Vivo - Contratos Empresariais Associativos e Controle de Condutas",
+  "convidados": [
+   {
+    "nome": "Amanda Athayde",
+    "sobrenome": "Athayde",
+    "citacao": "ATHAYDE, Amanda",
+    "variantes": [
+     "ATHAYDE, Amanda"
+    ]
+   }
+  ],
+  "autores": [],
+  "origem_convidado": "apresentadora",
+  "obra": "Aula Ao Vivo - Contratos Empresariais Associativos e Controle de Condutas.",
+  "ano_obra": null,
+  "data": "2026-12-07",
+  "duracao_seg": 4163,
+  "descricao": "📚 Profª UnB - Direito Empresarial e Concorrencial📖 Comércio Internacional | Compliance | Acordos | Arbitragem🎓 Pós Graduação e Cursos Online - https://amandaathayde.com.br/cursos-digitais▶ Instagram: https://www.instagram.com/direitoempresarialcafecomleite/",
+  "spotify": "https://podcasters.spotify.com/pod/show/direito-empresarial-caf-com-leite/episodes/Aula-Ao-Vivo---Contratos-Empresariais-Associativos-e-Controle-de-Condutas-e3o92hh",
+  "mp3": "https://anchor.fm/s/654b6580/podcast/play/125126641/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-15%2F431957726-44100-2-a763b40babb99.mp3",
+  "id": "extra-2026-12-07",
+  "youtube": "CnVvsKag_X4",
+  "transcricao": "ok",
+  "temas": [
+   "Contratos empresariais",
+   "Concorrência e antitruste",
+   "Arbitragem e solução de conflitos",
+   "Governança corporativa",
+   "Defesa comercial e comércio internacional",
+   "Startups, tecnologia e inovação"
+  ]
+ },
+ {
   "guid": "615c38e1-de94-4849-8a47-c5e76da4cb42",
   "numero": 339,
   "titulo": "#339: ATHAYDE, Amanda; FERREIRA, Carolina Araújo. OS CINCO TONS DO ANTITRUSTE E DO DIREITO DO TRABALHO (Acordos de não contratação de funcionários, Acordos de Fixação do Salário dos Funcionários...",
