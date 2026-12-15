@@ -1,5 +1,41 @@
 [
  {
+  "guid": "768a6313-12d8-426b-bd68-b75fec2f39dd",
+  "numero": null,
+  "titulo": "Direito Concorrencial aplicado ao futebol profissional",
+  "convidados": [
+   {
+    "nome": "Amanda Athayde",
+    "sobrenome": "Athayde",
+    "citacao": "ATHAYDE, Amanda",
+    "variantes": [
+     "ATHAYDE, Amanda"
+    ]
+   }
+  ],
+  "autores": [],
+  "origem_convidado": "apresentadora",
+  "obra": "Direito Concorrencial aplicado ao futebol profissional.",
+  "ano_obra": null,
+  "data": "2026-12-14",
+  "duracao_seg": 2793,
+  "descricao": "📚 Profª UnB - Direito Empresarial e Concorrencial📖 Comércio Internacional | Compliance | Acordos | Arbitragem🎓 Pós Graduação e Cursos Online - https://amandaathayde.com.br/cursos-digitais▶ Instagram: https://www.instagram.com/direitoempresarialcafecomleite/",
+  "spotify": "https://podcasters.spotify.com/pod/show/direito-empresarial-caf-com-leite/episodes/Direito-Concorrencial-aplicado-ao-futebol-profissional-e3qvdui",
+  "mp3": "https://anchor.fm/s/654b6580/podcast/play/127956370/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2F434822295-44100-2-b98600136d9f.mp3",
+  "id": "extra-2026-12-14",
+  "youtube": "qSulTR8KU4Y",
+  "transcricao": "ok",
+  "temas": [
+   "Sociedades anônimas (S.A.)",
+   "Contratos empresariais",
+   "Concorrência e antitruste",
+   "Arbitragem e solução de conflitos",
+   "Governança corporativa",
+   "Defesa comercial e comércio internacional",
+   "Direito do futebol e esporte"
+  ]
+ },
+ {
   "guid": "fc8bd931-bf4c-4278-805e-fa8c730f4a4c",
   "numero": null,
   "titulo": "Aula Ao Vivo - Contratos Empresariais Associativos e Controle de Condutas",
